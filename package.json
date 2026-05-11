@@ -1,0 +1,14 @@
+{
+  "name": "hr-recruitment-assistant",
+  "private": true,
+  "version": "1.0.0",
+  "description": "HR 招聘辅助系统原型",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^5.4.0"
+  }
+}
